@@ -1,0 +1,10 @@
+com\hostel\ui\SignupFrame.class
+com\hostel\ui\LoginFrame.class
+com\hostel\ui\RemoveStudentFrame.class
+com\database\DatabaseConnection.class
+com\hostel\TestConnection.class
+com\hostel\Main.class
+com\hostel\ui\DashboardFrame.class
+com\hostel\ui\AddStudentFrame.class
+com\hostel\ui\StudentListFrame.class
+com\hostel\ui\UpdateStudentFrame.class

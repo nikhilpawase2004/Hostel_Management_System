@@ -1,0 +1,2 @@
+1) mvn clean install
+2)mvn exec:java "-Dexec.mainClass=com.hostel.Main"

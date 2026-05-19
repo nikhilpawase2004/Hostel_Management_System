@@ -1,0 +1,32 @@
+hostel-management-system
+│
+├── src
+│   └── main
+│       ├── java
+│       │   └── com
+│       │       └── hostel
+│       │           ├── Main.java
+│       │           │
+│       │           ├── database
+│       │           │     └── DatabaseConnection.java
+│       │           │
+│       │           ├── ui
+│       │           │     ├── LoginFrame.java
+│       │           │     └── DashboardFrame.java
+│       │           │
+│       │           ├── model
+│       │           │     └── Student.java
+│       │           │
+│       │           ├── service
+│       │           │     └── StudentService.java
+│       │           │
+│       │           └── utils
+│       │
+│       └── resources
+│           ├── images
+│           ├── css
+│           └── html
+│
+├── pom.xml
+│
+└── README.md
